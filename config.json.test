@@ -1,0 +1,248 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "routeway": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "routeway",
+      "options": {
+        "baseURL": "https://api.routeway.ai/v1"
+      },
+      "models": {
+        "kimi-k2-0905:free": {
+          "tools": true,
+          "tool_call": true,
+          "name": "kimi-k2-0905:free"
+        }
+      }
+    },
+    "llama.cpp": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "llama.cpp",
+      "options": {
+        "baseURL": "http://ollama.lan:8080/v1",
+        "compatibility": "strict",
+        "includeUsage": true
+      },
+      "models": {
+        "designer": {
+          "tools": true,
+          "tool_call": true,
+          "name": "designer",
+          "options": {
+            "thinking": {
+              "type": "enabled"
+            }
+          },
+          "limit": {
+            "context": 128000,
+            "output": 32000
+          }
+        },
+        "designer-fixer": {
+          "tools": true,
+          "tool_call": true,
+          "name": "designer-fixer",
+          "limit": {
+            "context": 128000,
+            "output": 32000
+          }
+        },
+        "minimax-m2.5:cloud": {
+          "tools": true,
+          "tool_call": true,
+          "name": "minimax-m2.5:cloud",
+          "limit": {
+            "context": 256000,
+            "output": 32000
+          }
+        },
+        "Qwen3-Coder-30b-256k-virtuoso:latest": {
+          "tools": true,
+          "tool_call": true,
+          "name": "Qwen3-Coder-30b-256k-virtuoso",
+          "limit": {
+            "context": 256000,
+            "output": 32000
+          }
+        }
+      }
+    },
+    "GPU-Server": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "GPU-Server",
+      "options": {
+        "baseURL": "http://ollama-2.lan:8080/v1",
+        "compatibility": "strict",
+        "includeUsage": true,
+        "num_ctx": "256000"
+      },
+      "models": {
+        "programmer": {
+          "tools": true,
+          "name": "programmer",
+          "limit": {
+            "context": 208000,
+            "output": 32000
+          }
+        },
+        "quality": {
+          "tools": true,
+          "tool_call": true,
+          "name": "quality",
+          "limit": {
+            "context": 128000,
+            "output": 16000
+          }
+        },
+        "orchestrator": {
+          "tools": true,
+          "tool_call": true,
+          "name": "orchestrator",
+          "limit": {
+            "context": 208000,
+            "output": 32000
+          }
+        },
+        "librarian": {
+          "tools": true,
+          "tool_call": true,
+          "name": "librarian",
+          "limit": {
+            "context": 108032,
+            "output": 32000
+          }
+        },
+        "explorer": {
+          "tools": true,
+          "tool_call": true,
+          "name": "explorer",
+          "limit": {
+            "context": 108032,
+            "output": 32000
+          }
+        },
+        "fixer": {
+          "tools": true,
+          "tool_call": true,
+          "name": "fixer",
+          "limit": {
+            "context": 108032,
+            "output": 16000
+          }
+        },
+        "designer": {
+          "tools": true,
+          "tool_call": true,
+          "name": "designer",
+          "limit": {
+            "context": 128000,
+            "output": 16000
+          }
+        }
+      }
+    },
+    "TBD": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "TBD",
+      "options": {
+        "baseURL": "http://ollama-2.lan:8082/v1",
+        "compatibility": "strict",
+        "includeUsage": true,
+        "num_ctx": "262144"
+      },
+      "models": {
+        "GLM-4.7-Flash-UD-Q8_K_XL.gguf": {
+          "tools": true,
+          "name": "GLM-4.7-Flash-UD-Q8_K_XL.gguf",
+          "limit": {
+            "context": 128000,
+            "output": 16000
+          }
+        }
+      }
+    },
+    "opencode-local": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "opencode-local",
+      "options": {
+        "baseURL": "http://opencode-local.lan:8080/v1",
+        "compatibility": "strict",
+        "includeUsage": true
+      },
+      "models": {
+        "orchestrator": {
+          "tools": true,
+          "tool_call": true,
+          "name": "orchestrator",
+          "limit": {
+            "context": "416000",
+            "output": 32000
+          }
+        },
+        "programmer": {
+          "tools": true,
+          "tool_call": true,
+          "name": "programmer",
+          "limit": {
+            "context": "416000",
+            "output": 32000
+          }
+        },
+        "quality": {
+          "tools": true,
+          "tool_call": true,
+          "name": "quality",
+          "limit": {
+            "context": "256000",
+            "output": 32000
+          }
+        },
+        "designer": {
+          "tools": true,
+          "tool_call": true,
+          "name": "designer",
+          "limit": {
+            "context": "256000",
+            "output": 32000
+          }
+        },
+        "explorer": {
+          "tools": true,
+          "tool_call": true,
+          "name": "explorer",
+          "limit": {
+            "context": "324096",
+            "output": 32000
+          }
+        },
+        "librarian": {
+          "tools": true,
+          "tool_call": true,
+          "name": "librarian",
+          "limit": {
+            "context": "324096",
+            "output": 32000
+          }
+        },
+        "fixer": {
+          "tools": true,
+          "tool_call": true,
+          "name": "fixer",
+          "limit": {
+            "context": "324096",
+            "output": 32000
+          }
+        },
+        "embedding": {
+          "tools": true,
+          "tool_call": true,
+          "name": "embedding",
+          "limit": {
+            "context": "8192",
+            "output": 32000
+          }
+        }
+      }
+    }
+  }
+}

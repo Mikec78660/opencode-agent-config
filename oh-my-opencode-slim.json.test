@@ -1,0 +1,155 @@
+{
+  "preset": "dynamic",
+  "context_defaults": {
+    "embedding": {
+      "max_tokens": 8192,
+      "response_tokens": 4000
+    },
+    "explorer": {
+      "max_tokens": 64000,
+      "response_tokens": 2000
+    },
+    "librarian": {
+      "max_tokens": 64000,
+      "response_tokens": 2000
+    },
+    "fixer": {
+      "max_tokens": 128000,
+      "response_tokens": 4000
+    },
+    "designer": {
+      "max_tokens": 128000,
+      "response_tokens": 4000
+    },
+    "oracle": {
+      "max_tokens": 128000,
+      "response_tokens": 8000
+    },
+    "orchestrator": {
+      "max_tokens": 128000,
+      "response_tokens": 4000
+    },
+    "programmer": {
+      "max_tokens": 128000,
+      "response_tokens": 4000
+    },
+    "quality": {
+      "max_tokens": 128000,
+      "response_tokens": 4000
+    }
+  },
+  "background": {
+    "context_limits": {}
+  },
+  "presets": {
+    "dynamic": {
+      "oracle": {
+        "model": "opencode/big-pickle",
+        "variant": "high",
+        "skills": [],
+        "mcps": []
+      },
+      "orchestrator": {
+        "model": "opencode-local/orchestrator",
+        "skills": [
+          "*"
+        ],
+        "mcps": [
+          "websearch"
+        ]
+      },
+      "designer-fixer": {
+        "model": "llama.cpp/designer-fixer",
+        "variant": "low",
+        "skills": [
+          "agent-browser"
+        ],
+        "mcps": [
+          "browsermcp"
+        ]
+      },
+      "embedding": {
+        "model": "opencode-local/embedding",
+        "variant": "high",
+        "skills": [],
+        "mcps": []
+      },
+      "librarian": {
+        "model": "opencode-local/librarian",
+        "variant": "low",
+        "skills": [],
+        "mcps": [
+          "websearch",
+          "context7",
+          "grep_app"
+        ],
+        "uses_embedding": true
+      },
+      "explorer": {
+        "model": "opencode-local/explorer",
+        "variant": "low",
+        "skills": [],
+        "mcps": [],
+        "uses_embedding": true
+      },
+      "programmer": {
+        "model": "opencode-local/programmer",
+        "variant": "medium",
+        "skills": [],
+        "mcps": [
+          "websearch",
+          "context7"
+        ]
+      },
+      "quality": {
+        "model": "opencode-local/quality",
+        "variant": "medium",
+        "skills": [],
+        "mcps": []
+      }
+    }
+  },
+  "balanceProviderUsage": false,
+  "fallback": {
+    "enabled": true,
+    "timeoutMs": 15000,
+    "chains": {
+      "oracle": [
+        "opencode/big-pickle",
+        "opencode/gpt-5-nano"
+      ],
+      "orchestrator": [
+        "opencode/big-pickle",
+        "opencode/gpt-5-nano"
+      ],
+      "fixer": [
+        "opencode/big-pickle",
+        "opencode/minimax-m2.5-free"
+      ],
+      "designer": [
+        "opencode/big-pickle",
+        "opencode/gpt-5-nano"
+      ],
+      "librarian": [
+        "opencode/big-pickle",
+        "opencode/minimax-m2.5-free"
+      ],
+      "explorer": [
+        "opencode/big-pickle",
+        "opencode/minimax-m2.5-free"
+      ],
+      "programmer": [
+        "opencode/big-pickle",
+        "opencode/minimax-m2.5-free"
+      ],
+      "quality": [
+        "opencode/big-pickle",
+        "opencode/minimax-m2.5-free"
+      ],
+      "embedding": [
+        "opencode/big-pickle",
+        "opencode/gpt-5-nano"
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+.agent-card {
+  background: var(--bg-card);
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  min-width: 280px;
+  max-width: 320px;
+}
+
+/* Center header title */
+.agent-header h3 {
+  text-align: center;
+}
+
+/* Image container - centers image and adds margin from title */
+.agent-image-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.agent-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--bg-secondary);
+}
+
+.agent-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 16px;
+  object-fit: cover;
+  background: var(--bg-secondary);
+}
+
+.agent-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.agent-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.model-select {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.model-select label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.model-select select {
+  padding: 0.5rem;
+  border: 1px solid var(--bg-secondary);
+  border-radius: 4px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.model-select select:focus {
+  outline: none;
+  border-color: var(--accent);
+}

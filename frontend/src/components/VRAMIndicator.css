@@ -1,0 +1,44 @@
+.vram-indicator {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background: var(--bg-secondary);
+  border-radius: 4px;
+}
+
+.vram-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.vram-label {
+  color: var(--text-secondary);
+}
+
+.vram-value {
+  font-weight: 500;
+}
+
+.vram-value.warning {
+  color: var(--warning);
+}
+
+.fit-status {
+  margin-top: 0.5rem;
+  padding: 0.25rem;
+  text-align: center;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.fit-status.fits {
+  background: rgba(76, 175, 80, 0.2);
+  color: var(--success);
+}
+
+.fit-status.warning {
+  background: rgba(255, 152, 0, 0.2);
+  color: var(--warning);
+}

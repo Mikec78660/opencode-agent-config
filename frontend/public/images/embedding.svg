@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#1a1a2e"/>
+  <circle cx="100" cy="80" r="40" fill="#4a4a6a"/>
+  <path d="M60 140 Q100 180 140 140" stroke="#4a4a6a" stroke-width="8" fill="none"/>
+  <text x="100" y="185" font-family="Arial" font-size="14" fill="#888" text-anchor="middle">embedding</text>
+</svg>

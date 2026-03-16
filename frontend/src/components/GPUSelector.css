@@ -1,0 +1,46 @@
+.gpu-selector {
+  margin-top: 0.5rem;
+}
+
+.gpu-selector-label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.gpu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.gpu-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  background: var(--bg-secondary);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.gpu-item:hover {
+  background: var(--bg-card);
+}
+
+.gpu-item input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.gpu-id {
+  font-weight: 500;
+  min-width: 50px;
+}
+
+.gpu-vram {
+  color: var(--text-secondary);
+}
